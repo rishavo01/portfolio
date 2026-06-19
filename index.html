@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Profile Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Rishav Singh</h1>
+        <p>Aspiring Web Developer</p>
+
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#education">Education</a> |
+            <a href="#contact">Contact</a>
+
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="porfolio.webp" alt="Profile Photo" width="200">
+            <p>
+                Hello! My name is  Rishav Singh. I am passionate about web development
+                and enjoy learning new technologies.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="skills">
+            <h2>Skills</h2>
+
+            <h3>Technical Skills</h3>
+            <!-- bullet points -->
+            <ul>  
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <h3>Hobbies</h3>
+            <!-- Ordered List. -->
+            <ol>
+                <li>Coding</li>
+                <li>Reading</li>
+                <li>Playing Cricket</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <section id="education">
+            <h2>Education</h2>
+
+            <table border="1" cellpadding="8">
+                <!-- horizontal row -->
+                 <!-- Table Row -->
+                <tr>
+                    <th>Year</th>
+                    <th>Institution</th>
+                    <th>Qualification</th>
+                </tr>
+                <tr>
+                    <td>2024</td>
+                    <td>ABC College</td>
+                    <td>High School</td>
+                </tr>
+                <tr>
+                    <td>2025</td>
+                    <td>XYZ Institute</td>
+                    <td>Web Development</td>
+                </tr>
+                
+            </table>
+        </section>
+
+        <hr>
+        
+
+        <section>
+            <h2>Useful Links</h2>
+            <!-- ul → Unordered List → Bullets (•) -->
+            <!-- ol → Ordered List → Numbers (1, 2, 3) -->
+            <!-- li → List Item → One entry inside the list -->
+            <ul>
+                <li><a href="https://github.com" target="_blank">GitHub</a></li>
+                <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+                <li><a href="https://example.com" target="_blank">Portfolio</a></li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form>
+                <label for="name">Name:</label> <br>
+                <input type="text" id="name" name="name"><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="5" cols="30"></textarea><br><br>
+
+                <input type="submit" value="Send">
+                <input type="reset" value="Clear">
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p> 2026 Rishav Singh. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+

@@ -1,0 +1,197 @@
+
+/* Import the Poppins font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+/* Reset default browser spacing for all elements */
+* {
+    margin: 0;                 /* Remove outside spacing */
+    padding: 0;                /* Remove inside spacing */
+    box-sizing: border-box;    /* Include padding and border in width/height */
+}
+
+/* Style the whole webpage */
+body {
+    font-family: 'Poppins', sans-serif; /* Set default font */
+    background: #ffffff;                /* Light purple background */
+    color: #404040;                        /* Dark gray text color */
+}
+
+/* Header section */
+header {
+    background: linear-gradient(135deg, #7c3aed, #4f46e5); /* Purple gradient */
+    color: white;                
+    text-align: center;          /* Center align content */
+    padding: 80px 20px;          /* Space inside the header */
+}
+
+
+/* Main heading inside header */
+header h1 {
+    font-size: 50px;                 /* Large text size */
+    margin-bottom: 10px;         /* Space below heading */
+    /* font-family: 'Black Ops One', cursive; */
+}
+
+/* Subtitle inside header */
+header p {
+    margin-bottom: 25px;         /* Space below paragraph */
+}
+
+/* Navigation bar */
+nav {
+    margin-top: 20px;            /* Space above navigation */
+}
+
+/* Navigation links */
+nav a {
+    text-decoration: none;       /* Remove underline */
+    color: white;                /* White text */
+    background: rgba(255,255,255,0.2); /* Semi-transparent background */
+    padding: 8px 16px;           /* Space inside button */
+    margin: 5px;                 /* Space between buttons */
+    border-radius: 20px;         /* Rounded corners */
+    transition: 0.3s;            /* Smooth hover effect */
+}
+
+/* Change link style when mouse hovers */
+nav a:hover {
+    background: white;           /* White background */
+    color: #7c3aed;              /* Purple text */
+}
+
+/* Main content container */
+main {
+    max-width: 1100px;           /* Maximum width */
+    margin: 40px auto;           /* Center horizontally */
+    padding: 20px;               /* Inner spacing */
+}
+
+/* Each content section/card */
+section {
+    background: white;           /* White card background */
+    padding: 30px;               /* Inner spacing */
+    margin-bottom: 30px;         /* Space below section */
+    border-radius: 15px;         /* Rounded corners */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08); /* Soft shadow */
+}
+
+/* Main section headings */
+h2 {
+    color: #7c3aed;              /* Purple color */
+    margin-bottom: 20px;         /* Space below */
+}
+
+
+/* Subheadings */
+h3 {
+    color: #555;                 /* Gray color */
+    margin-bottom: 10px;         /* Space below */
+}
+
+/* Profile image styling */
+img {
+    width: 150px;                /* Fixed width */
+    height: 150px;               /* Fixed height */
+    border-radius: 50%;          /* Make image circular */
+    object-fit: cover;           /* Crop image nicely */
+    border: 5px solid #ece5ff;   /* Light border */
+    margin-bottom: 150px;         /* Space below image */
+}
+
+/* Unordered and ordered lists */
+ul,
+ol {
+    margin-left: 25px;           /* Indent lists */
+}
+
+/* Individual list items */
+li {
+    margin: 8px 0;               /* Vertical spacing */
+}
+
+/* Table styling */
+table {
+    width: 100%;                 /* Full width */
+    border-collapse: collapse;   /* Merge borders */
+}
+
+/* Table header cells */
+th {
+    background: #7c3aed;         /* Purple background */
+    color: white;                /* White text */
+}
+
+/* Table cells */
+th,
+td {
+    padding: 12px;               /* Space inside cells */
+    border: 1px solid #eee;      /* Light border */
+    text-align: left;            /* Align text left */
+}
+
+/* Links inside sections */
+section a {
+    color: #7c3aed;              /* Purple links */
+    text-decoration: none;       /* Remove underline */
+    margin-right: 10px;          /* Space after link */
+}
+
+/* Underline links on hover */
+section a:hover {
+    text-decoration: underline;
+}
+
+/* Text inputs and textarea */
+input,
+textarea {
+    width: 100%;                 /* Full width */
+    padding: 12px;               /* Inner spacing */
+    margin-top: 6px;             /* Space above */
+    margin-bottom: 15px;         /* Space below */
+    border: 1px solid #ddd;      /* Light border */
+    border-radius: 8px;          /* Rounded corners */
+    font-size: 15px;             /* Text size */
+}
+
+/* When input or textarea is selected */
+input:focus,
+textarea:focus {
+    outline: none;               /* Remove default outline */
+    border-color: #7c3aed;       /* Purple border */
+}
+
+/* Submit and Reset buttons */
+input[type="submit"],
+input[type="reset"] {
+    width: auto;                 /* Fit content */
+    background: #7c3aed;         /* Purple background */
+    color: white;               
+    border: none;                /* No border */
+    padding: 10px 22px;          /* Inner spacing */
+    border-radius: 25px;         /* Rounded button */
+    cursor: pointer;             /* Hand cursor */
+    transition: 0.3s;            /* Smooth animation */
+}
+
+/* Button hover effect */
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background: #5b21b6;         /* Darker purple */
+}
+
+/* Footer styling */
+footer {
+    background: #5ca0ff;         /* Dark background */
+    color: white;                /* White text */
+    text-align: center;          /* Center text */
+    padding: 25px;               /* Inner spacing */
+    margin-top: 40px;            /* Space above footer */
+}
+
+/* Hide all horizontal rules (<hr>) */
+hr {
+    display: none;
+}
+
